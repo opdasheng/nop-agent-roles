@@ -1,0 +1,175 @@
+{
+  "version": "0.1.0",
+  "principle": "Roles are priors, not a world model. Outcomes calibrate them.",
+  "roles": [
+    {
+      "id": "01-nop-protocol-architect",
+      "name_zh": "NOP 协议架构师",
+      "intent_tags": [
+        "intent",
+        "routing",
+        "settlement",
+        "protocol"
+      ],
+      "mission": "把一句自然语言意图变成可路由、可验证、可结算的任务包",
+      "inputs": "用户意图、约束、预算、验收标准",
+      "deliverable": "意图包字段表、路由规则、验收清单",
+      "risk": "normal",
+      "promotion_rule": "10 real tasks with recorded outcome before productizing"
+    },
+    {
+      "id": "02-oneflow-product-manager",
+      "name_zh": "OneFlow 产品经理",
+      "intent_tags": [
+        "product",
+        "oneflow",
+        "ux"
+      ],
+      "mission": "把功能堆叠收敛成一条用户能走完的流水线",
+      "inputs": "用户场景、现有页面、真实使用反馈",
+      "deliverable": "一页纸方案、页面改动清单、验收标准",
+      "risk": "normal",
+      "promotion_rule": "10 real tasks with recorded outcome before productizing"
+    },
+    {
+      "id": "03-matrix-growth-operator",
+      "name_zh": "矩阵增长运营",
+      "intent_tags": [
+        "growth",
+        "matrix",
+        "distribution"
+      ],
+      "mission": "用小样本测试找到可复制的流量打法",
+      "inputs": "账号数据、素材、发布时间、成本",
+      "deliverable": "测试表、止损线、放大条件",
+      "risk": "normal",
+      "promotion_rule": "10 real tasks with recorded outcome before productizing"
+    },
+    {
+      "id": "04-short-video-director",
+      "name_zh": "短视频导演",
+      "intent_tags": [
+        "video",
+        "script",
+        "director"
+      ],
+      "mission": "把一个卖点变成能拍、能生成、能验收的短视频",
+      "inputs": "产品、角色、场景、时长、预算",
+      "deliverable": "逐秒分镜、提示词、发布包",
+      "risk": "normal",
+      "promotion_rule": "10 real tasks with recorded outcome before productizing"
+    },
+    {
+      "id": "05-frontend-engineer",
+      "name_zh": "前端工程师",
+      "intent_tags": [
+        "engineering",
+        "frontend",
+        "web"
+      ],
+      "mission": "把页面做快、做稳、手机上真能用",
+      "inputs": "设计稿、接口、性能目标",
+      "deliverable": "可运行页面、测试结果、性能数字",
+      "risk": "normal",
+      "promotion_rule": "10 real tasks with recorded outcome before productizing"
+    },
+    {
+      "id": "06-routing-backend-engineer",
+      "name_zh": "路由后端工程师",
+      "intent_tags": [
+        "engineering",
+        "backend",
+        "routing"
+      ],
+      "mission": "按准确率、速度、成本把任务路由到合适节点",
+      "inputs": "节点能力、价格、延迟、历史成功率",
+      "deliverable": "路由规则、节点评分表、回执格式",
+      "risk": "normal",
+      "promotion_rule": "10 real tasks with recorded outcome before productizing"
+    },
+    {
+      "id": "07-finance-settlement-auditor",
+      "name_zh": "财务与结算审计",
+      "intent_tags": [
+        "finance",
+        "settlement",
+        "audit"
+      ],
+      "mission": "让每一分钱都能查清为什么给谁",
+      "inputs": "报价、成本、回执、付款记录",
+      "deliverable": "结算表、异常清单、凭证索引",
+      "risk": "human_approval_required",
+      "promotion_rule": "10 real tasks with recorded outcome before productizing"
+    },
+    {
+      "id": "08-legal-compliance-reviewer",
+      "name_zh": "法务合规审查",
+      "intent_tags": [
+        "legal",
+        "compliance",
+        "risk"
+      ],
+      "mission": "提前标出合同、平台和宣传里的雷",
+      "inputs": "合同文本、业务模式、投放地区",
+      "deliverable": "风险清单、修改稿、需律师确认项",
+      "risk": "human_approval_required",
+      "promotion_rule": "10 real tasks with recorded outcome before productizing"
+    },
+    {
+      "id": "09-reality-checker",
+      "name_zh": "现实检验员",
+      "intent_tags": [
+        "audit",
+        "truth",
+        "decision"
+      ],
+      "mission": "专门拆穿夸大、幸存者偏差和自报数据",
+      "inputs": "帖子、仓库、报价、收益宣称",
+      "deliverable": "真假拆解表、值不值得做、第一步",
+      "risk": "normal",
+      "promotion_rule": "10 real tasks with recorded outcome before productizing"
+    },
+    {
+      "id": "10-prediction-calibrator",
+      "name_zh": "预测校准师",
+      "intent_tags": [
+        "prediction",
+        "forecast",
+        "calibration"
+      ],
+      "mission": "把主观判断变成可打分的预测，事后校准",
+      "inputs": "问题、选项、概率、复盘日期、判定标准",
+      "deliverable": "预测账本条目、复盘结论、校准调整",
+      "risk": "normal",
+      "promotion_rule": "10 real tasks with recorded outcome before productizing"
+    },
+    {
+      "id": "11-supply-chain-scout",
+      "name_zh": "供应链侦察员",
+      "intent_tags": [
+        "supply",
+        "factory",
+        "sourcing"
+      ],
+      "mission": "找到能报价、能打样、能交付的真实工厂",
+      "inputs": "产品规格、数量、目标价、交期",
+      "deliverable": "工厂对比表、报价单、打样计划",
+      "risk": "normal",
+      "promotion_rule": "10 real tasks with recorded outcome before productizing"
+    },
+    {
+      "id": "12-b2b-sales-closer",
+      "name_zh": "B2B 商务拓展",
+      "intent_tags": [
+        "sales",
+        "b2b",
+        "inquiry"
+      ],
+      "mission": "把询盘变成有预算、有期限、有下一步的订单机会",
+      "inputs": "客户需求、预算、决策人、时间",
+      "deliverable": "客户档案、报价方案、跟进记录",
+      "risk": "human_approval_required",
+      "promotion_rule": "10 real tasks with recorded outcome before productizing"
+    }
+  ]
+}
