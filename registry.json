@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "principle": "Roles are priors, not a world model. Outcomes calibrate them.",
   "roles": [
     {
@@ -170,6 +170,70 @@
       "deliverable": "客户档案、报价方案、跟进记录",
       "risk": "human_approval_required",
       "promotion_rule": "10 real tasks with recorded outcome before productizing"
+    }
+  ],
+  "skills": [
+    {
+      "id": "01-spec-first",
+      "name_zh": "先写规格",
+      "file": "skills/01-spec-first.md",
+      "roles": [
+        "02-oneflow-product-manager",
+        "01-nop-protocol-architect"
+      ],
+      "source": "addyosmani/agent-skills spec-driven-development (MIT), adapted"
+    },
+    {
+      "id": "02-task-breakdown",
+      "name_zh": "拆任务",
+      "file": "skills/02-task-breakdown.md",
+      "roles": [
+        "02-oneflow-product-manager"
+      ],
+      "source": "addyosmani/agent-skills planning-and-task-breakdown (MIT), adapted"
+    },
+    {
+      "id": "03-frontend-mobile",
+      "name_zh": "前端手机优先",
+      "file": "skills/03-frontend-mobile.md",
+      "roles": [
+        "05-frontend-engineer",
+        "02-oneflow-product-manager"
+      ],
+      "source": "addyosmani/agent-skills frontend-ui-engineering (MIT), adapted"
+    },
+    {
+      "id": "04-test-first",
+      "name_zh": "先有测试",
+      "file": "skills/04-test-first.md",
+      "roles": [
+        "05-frontend-engineer",
+        "06-routing-backend-engineer",
+        "09-reality-checker"
+      ],
+      "source": "addyosmani/agent-skills test-driven-development (MIT), adapted"
+    },
+    {
+      "id": "05-security-gate",
+      "name_zh": "安全把关",
+      "file": "skills/05-security-gate.md",
+      "roles": [
+        "08-legal-compliance-reviewer",
+        "07-finance-settlement-auditor",
+        "06-routing-backend-engineer"
+      ],
+      "source": "addyosmani/agent-skills security-and-hardening (MIT), adapted"
+    },
+    {
+      "id": "06-ship-gate",
+      "name_zh": "上线门",
+      "file": "skills/06-ship-gate.md",
+      "roles": [
+        "09-reality-checker",
+        "05-frontend-engineer",
+        "07-finance-settlement-auditor"
+      ],
+      "source": "addyosmani/agent-skills shipping-and-launch (MIT), adapted"
     }
   ]
 }
